@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:09:34+00:00",
+  "generatedAt": "2026-12-10T22:06:55+00:00",
   "source": "fetch_photos.py (public Drive folders)",
   "properties": {
     "1 Waterfall Avenue, Drumcondra, Dublin 3, D03 DA24": {
@@ -963,44 +963,9 @@
       "folder": "https://drive.google.com/drive/folders/1Vr1EsxlSvpSiKfPWAKzRSh3eiPAoWv_P?usp=drive_link",
       "images": [
         {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/16w4iQubwBofV4Y5CS3fRMp6ewGxGsJrl.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/16w4iQubwBofV4Y5CS3fRMp6ewGxGsJrl_t.jpg",
-          "name": "6"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1CJAHuMLt6poAsxTKfHRr5AIc9J3OU4pv.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1CJAHuMLt6poAsxTKfHRr5AIc9J3OU4pv_t.jpg",
-          "name": "8"
-        },
-        {
           "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1E4lQL5GRFHY6XA68zHvMgFMUlRN9PnGt.jpg",
           "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1E4lQL5GRFHY6XA68zHvMgFMUlRN9PnGt_t.jpg",
           "name": "1"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1E5LTvo7p2DaYXtN3CVD_SxwJWHZ_eBH1.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1E5LTvo7p2DaYXtN3CVD_SxwJWHZ_eBH1_t.jpg",
-          "name": "7"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1RJuhgi9VRVp5bQizVi6JxEUdtjadUUgi.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1RJuhgi9VRVp5bQizVi6JxEUdtjadUUgi_t.jpg",
-          "name": "Twin bed -1"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1WeN2xsQuRxmpqbjHZ5bu0SkEzfJ-2peS.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1WeN2xsQuRxmpqbjHZ5bu0SkEzfJ-2peS_t.jpg",
-          "name": "9"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1YPvnErJCLj1IAh52UADSIYPDg0fKzvW6.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1YPvnErJCLj1IAh52UADSIYPDg0fKzvW6_t.jpg",
-          "name": "Twin bed -2"
-        },
-        {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1bV80S8izla8NMRbFNy3kNsKx1Y3gljIH.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1bV80S8izla8NMRbFNy3kNsKx1Y3gljIH_t.jpg",
-          "name": "4"
         },
         {
           "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1dfQt3PTL46t84cSIgxUVyTq3vggtw6oO.jpg",
@@ -1013,14 +978,34 @@
           "name": "2"
         },
         {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1pCzGW7YYjliDLSbnBqRN64Nv5ETZX2wv.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1pCzGW7YYjliDLSbnBqRN64Nv5ETZX2wv_t.jpg",
-          "name": "5"
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1yMrltTCOC97BBR2gsQg8pPGSpaiUP3Bp.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1yMrltTCOC97BBR2gsQg8pPGSpaiUP3Bp_t.jpg",
+          "name": "3"
         },
         {
-          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1up-CLvtYd97y5mNSgmavtOS5tDtou0Jr.jpg",
-          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1up-CLvtYd97y5mNSgmavtOS5tDtou0Jr_t.jpg",
-          "name": "Twin bed -3"
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1bV80S8izla8NMRbFNy3kNsKx1Y3gljIH.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1bV80S8izla8NMRbFNy3kNsKx1Y3gljIH_t.jpg",
+          "name": "4"
+        },
+        {
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/16w4iQubwBofV4Y5CS3fRMp6ewGxGsJrl.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/16w4iQubwBofV4Y5CS3fRMp6ewGxGsJrl_t.jpg",
+          "name": "6"
+        },
+        {
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1WeN2xsQuRxmpqbjHZ5bu0SkEzfJ-2peS.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1WeN2xsQuRxmpqbjHZ5bu0SkEzfJ-2peS_t.jpg",
+          "name": "9"
+        },
+        {
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1zgodcQ78isHxvmguDUy8aDPqB82wy0Ok.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/1zgodcQ78isHxvmguDUy8aDPqB82wy0Ok_t.jpg",
+          "name": "Twin Room 2"
+        },
+        {
+          "full": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/147EHWrntN6UFET3NmCjf0DnQG1RADaEi.jpg",
+          "thumb": "photos/apartment-8-the-sidings-marshall-yards-east-road-dublin-3-d0/147EHWrntN6UFET3NmCjf0DnQG1RADaEi_t.jpg",
+          "name": "Twin Room"
         }
       ]
     },
