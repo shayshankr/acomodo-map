@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:20:53+00:00",
+  "generatedAt": "2026-12-30T13:48:57+00:00",
   "source": "portfolio.csv",
   "stats": {
     "properties": 30,
@@ -2057,11 +2057,6 @@
         "folder": "https://drive.google.com/drive/folders/1aoBNAWuh9UJwN-TpZrmJETnfe50jIb1w?usp=drive_link",
         "images": [
           {
-            "name": "1 cover photo",
-            "full": "photos/195-barton-road-east-dundrum-d14n765/1iGV3LU-HB0VfYLpKVE9NUwcIjAyjw9bD.jpg",
-            "thumb": "photos/195-barton-road-east-dundrum-d14n765/1iGV3LU-HB0VfYLpKVE9NUwcIjAyjw9bD_t.jpg"
-          },
-          {
             "name": "10",
             "full": "photos/195-barton-road-east-dundrum-d14n765/14dAJJJdxlO6SltVCgdHu3lfUVFWJqurK.jpg",
             "thumb": "photos/195-barton-road-east-dundrum-d14n765/14dAJJJdxlO6SltVCgdHu3lfUVFWJqurK_t.jpg"
@@ -2070,16 +2065,6 @@
             "name": "11",
             "full": "photos/195-barton-road-east-dundrum-d14n765/1IGZ2OYY6THuAKlv6b7su3c7tHx8Xgcqz.jpg",
             "thumb": "photos/195-barton-road-east-dundrum-d14n765/1IGZ2OYY6THuAKlv6b7su3c7tHx8Xgcqz_t.jpg"
-          },
-          {
-            "name": "12",
-            "full": "photos/195-barton-road-east-dundrum-d14n765/15ceGQsYwGOxrTFb4GLlN8LP4IAJnwAas.jpg",
-            "thumb": "photos/195-barton-road-east-dundrum-d14n765/15ceGQsYwGOxrTFb4GLlN8LP4IAJnwAas_t.jpg"
-          },
-          {
-            "name": "2",
-            "full": "photos/195-barton-road-east-dundrum-d14n765/1qrifBSu2dhIOzJffIbrM6_xLwI3zhM1F.jpg",
-            "thumb": "photos/195-barton-road-east-dundrum-d14n765/1qrifBSu2dhIOzJffIbrM6_xLwI3zhM1F_t.jpg"
           },
           {
             "name": "3",
